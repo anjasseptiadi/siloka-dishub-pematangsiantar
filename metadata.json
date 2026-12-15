@@ -1,0 +1,11 @@
+{
+  "name": "Remix SILOKA — Dishub Kota Pematangsiantar",
+  "description": "Sistem Informasi Lokasi dan Kondisi Aset Perlengkapan Jalan berbasis Web GIS Dinas Perhubungan Kota Pematangsiantar, Sumatera Utara.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
